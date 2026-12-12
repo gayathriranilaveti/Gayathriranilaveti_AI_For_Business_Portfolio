@@ -1,6 +1,10 @@
 # Gayathriranilaveti_AI_For_Business_Portfolio
 Applied AI for Business Learning Portfolio- Hands-on Projects
 
+# Applied AI Solutions for Business and Technology<br>
+
+**Gayathri Laveti**<br>
+
 ## Reflection\<br>
 
 Throughout this course, I learned how machine learning and artificial intelligence can be applied to solve real-world business and technology problems. I gained an understanding of different machine learning techniques, including classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks, and natural language processing. These projects helped me understand how machine learning models work and how they can be used to analyze data, identify patterns, and support business decisions.
